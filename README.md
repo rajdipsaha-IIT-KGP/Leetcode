@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0200-number-of-islands) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0100-same-tree) |
@@ -1009,6 +1013,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Bitmask
