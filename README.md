@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2295-replace-elements-in-an-array](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2747-count-zero-request-servers](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2747-count-zero-request-servers) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1970-last-day-where-you-can-still-cross](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2045-second-minimum-time-to-reach-destination) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1971-find-if-path-exists-in-graph](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2045-second-minimum-time-to-reach-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1301-number-of-paths-with-max-score](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -577,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3310-remove-methods-from-project) |
@@ -610,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0310-minimum-height-trees) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Dynamic Programming
 |  |
@@ -665,6 +671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1755-closest-subsequence-sum](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1755-closest-subsequence-sum) |
 | [1872-stone-game-viii](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -1183,6 +1190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/0139-word-break) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
