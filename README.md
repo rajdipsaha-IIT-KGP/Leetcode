@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1872-stone-game-viii) |
 | [1905-count-sub-islands](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1905-count-sub-islands) |
+| [1928-minimum-cost-to-reach-destination-in-time](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1319-number-of-operations-to-make-network-connected](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+| [1928-minimum-cost-to-reach-destination-in-time](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2045-second-minimum-time-to-reach-destination) |
@@ -720,6 +722,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1755-closest-subsequence-sum](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1755-closest-subsequence-sum) |
 | [1872-stone-game-viii](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1872-stone-game-viii) |
+| [1928-minimum-cost-to-reach-destination-in-time](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1409,6 +1412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [1928-minimum-cost-to-reach-destination-in-time](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajdipsaha-IIT-KGP/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Brainteaser
 |  |
